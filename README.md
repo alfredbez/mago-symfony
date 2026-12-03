@@ -1,5 +1,11 @@
 # alfredbez/mago-symfony
 
+> [!WARNING]
+> **This repository is archived and this package is abandoned on Packagist.** Development moved to [`FriendsOfMago/mago-symfony`](https://github.com/FriendsOfMago/mago-symfony) ([documentation](https://friendsofmago.github.io/mago-symfony/)).
+> Migrate with `composer remove --dev alfredbez/mago-symfony && composer require --dev friendsofmago/mago-symfony`.
+> Update `mago.toml` to point your worker command to `vendor/friendsofmago/mago-symfony/resources/worker.php`.
+> Update any `@mago-ignore` or `mago.toml` code prefixes from `alfredbez/symfony/*` to `symfony/*` (and `symfony-tree-builder-root/invalid-root-node-method`).
+
 [![ci](https://github.com/alfredbez/mago-symfony/actions/workflows/ci.yml/badge.svg)](https://github.com/alfredbez/mago-symfony/actions/workflows/ci.yml)
 [![Packagist version](https://img.shields.io/packagist/v/alfredbez/mago-symfony.svg)](https://packagist.org/packages/alfredbez/mago-symfony)
 [![Packagist downloads](https://img.shields.io/packagist/dt/alfredbez/mago-symfony.svg)](https://packagist.org/packages/alfredbez/mago-symfony)
